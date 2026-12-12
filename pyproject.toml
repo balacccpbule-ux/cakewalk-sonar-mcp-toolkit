@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cakewalk-sonar-mcp-toolkit"
+version = "1.0.0"
+description = "Zero-dependency MIDI compiler, anti-stuck-note sanitizer, harmonic clash auditor, CakeScript (Lua) atomic loader, and AI Agent Skill for Cakewalk Sonar MCP."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Afires" }
+]
+keywords = ["cakewalk", "sonar", "mcp", "daw", "midi", "ai-agent", "cakescript", "music-generation"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio :: MIDI",
+]
+
+[project.scripts]
+sonar-midi-toolkit = "sonar_midi_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
