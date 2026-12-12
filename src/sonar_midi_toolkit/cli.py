@@ -5,6 +5,8 @@ Usage:
   python -m sonar_midi_toolkit audit <sonar_dump.txt>
 """
 
+from __future__ import annotations
+
 import argparse
 import sys
 

@@ -8,6 +8,8 @@ and legato basses will suffer permanent stuck notes (lost NoteOff state) if:
 3. A note's NoteOff touches or crosses `clip.cropEndTime`.
 """
 
+from __future__ import annotations
+
 from collections import defaultdict
 from typing import Dict, Iterable, List, Sequence, Tuple
 

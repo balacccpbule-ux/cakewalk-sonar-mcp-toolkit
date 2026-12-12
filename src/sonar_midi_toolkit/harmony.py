@@ -9,6 +9,8 @@ p1, p2 chosen from S across ALL tracks and ANY octaves satisfy:
   - abs(p1 - p2) % 12 != 1   (0 compound minor-9th / b9 clashes)
 """
 
+from __future__ import annotations
+
 from dataclasses import dataclass, field
 from typing import Dict, List, Optional, Sequence, Tuple
 
